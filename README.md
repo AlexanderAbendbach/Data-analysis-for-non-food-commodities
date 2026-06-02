@@ -64,6 +64,7 @@ Data analysis for non-food commodities - Part 1 (ETL).ipynb
 Data analysis for non-food commodities - Part 2 (EDA).ipynb
 Data analysis for non-food commodities - Part 3 (Forecasting).ipynb
 ```
+For Part 3 pre-download the mined data frames from the folder 'Processed data'
 
 ## Status
 
