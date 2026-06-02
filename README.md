@@ -68,4 +68,4 @@ For Part 3 pre-download the mined data frames from the folder 'Processed data'
 
 ## Status
 
-Part 1 and Part 2 are completed. Part 3 focuses on forecasting and model evaluation.
+Complete
